@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://bn6p7no6fd1l"]
+
+[ext_resource type="Script" uid="uid://cj0ptearxsxrq" path="res://rootknight.gd" id="1_nsuie"]
+[ext_resource type="Texture2D" uid="uid://dig10ivs3wga0" path="res://assets/images/BlackKnight.png" id="2_26ldq"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_np0bx"]
+
+[node name="rootknight" type="Node2D"]
+
+[node name="rootknight" type="CharacterBody2D" parent="."]
+script = ExtResource("1_nsuie")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="rootknight"]
+shape = SubResource("CapsuleShape2D_np0bx")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_26ldq")

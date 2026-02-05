@@ -1,0 +1,532 @@
+[gd_scene load_steps=61 format=3 uid="uid://doa5q2mj5n7cx"]
+
+[ext_resource type="Texture2D" uid="uid://gjxxs7b8ja3" path="res://assets/level_l3/ChatGPT Image Sep 6, 2025, 01_15_09 PM-fotor-2025090715037.png" id="1_l2pgs"]
+[ext_resource type="Script" uid="uid://beqvhx0tvlg8u" path="res://level_3.gd" id="1_o1pby"]
+[ext_resource type="AudioStream" uid="uid://e12wjfn1j1lr" path="res://assets/audio/1 - Salutations.mp3" id="2_5lcx6"]
+[ext_resource type="Script" uid="uid://bn8lp1e5ioctq" path="res://board_z__l_3.gd" id="2_qrujo"]
+[ext_resource type="Texture2D" uid="uid://bol4uhw1pw0oh" path="res://assets/level_l3/Gemini_Generated_Image_yiyytmyiy (1).png" id="3_r45hk"]
+[ext_resource type="Texture2D" uid="uid://dyivwmrluu8pw" path="res://assets/level_l3/ChatGPT Image Sep 6, 2025, 01_11_50 PM (1)-fotor-2025090714595.png" id="4_2272n"]
+[ext_resource type="Texture2D" uid="uid://dvgjb3unnnls2" path="res://assets/level_l3/Gemini_Generated_Image_yiyytmyiy.png" id="4_h74q7"]
+[ext_resource type="Script" uid="uid://bemjih1opnh2v" path="res://back_l_3.gd" id="5_kgaxw"]
+[ext_resource type="Script" uid="uid://cilo7g2prxo7q" path="res://l_3_knight_1.gd" id="5_mu84n"]
+[ext_resource type="Texture2D" uid="uid://2m88clloc788" path="res://assets/level_l3/Gemini_Generated_Image_ycfhe9ycf (1).png" id="5_tqa8r"]
+[ext_resource type="AudioStream" uid="uid://cnu2gkakk1up4" path="res://assets/audio/pop-clean-312648.mp3" id="6_1qwjn"]
+[ext_resource type="Texture2D" uid="uid://dvd75e5eonyde" path="res://assets/level_l3/ChatGPT Image Sep 6, 2025, 01_23_45 PM (1)-fotor-20250907145738.png" id="6_bs5pn"]
+[ext_resource type="Texture2D" uid="uid://dhipr5u1v5xxr" path="res://assets/level_l3/Gemini_Generated_Image_ycfhe9ycf.png" id="6_kgaxw"]
+[ext_resource type="AudioStream" uid="uid://t6vlhp8bxmge" path="res://assets/audio/click-bubble-351951.mp3" id="7_1vlh0"]
+[ext_resource type="Script" uid="uid://cenfryvt0urs8" path="res://l_3_kinght_2.gd" id="7_bmsap"]
+[ext_resource type="Script" uid="uid://c2qaskyrtf30q" path="res://reset_l_3.gd" id="8_kgaxw"]
+[ext_resource type="Script" uid="uid://cft5nhbxo0152" path="res://l_3_kinght_3.gd" id="8_rqrji"]
+[ext_resource type="Script" uid="uid://brl5qnjoki7fi" path="res://l_3_knight_4.gd" id="9_8x87a"]
+[ext_resource type="Script" uid="uid://dm0lbtiw1s3af" path="res://l_3_knight_5.gd" id="10_ci4mn"]
+[ext_resource type="Script" uid="uid://c28ldofuvj1ie" path="res://l_3_knight_6.gd" id="11_sotx7"]
+[ext_resource type="Script" uid="uid://cx3c48413jti2" path="res://l_3_rook_1.gd" id="12_7oc4e"]
+[ext_resource type="Texture2D" uid="uid://bu8k3ooj5skx2" path="res://assets/menu/Pi7_cropper (7) (2).png" id="12_367j0"]
+[ext_resource type="Texture2D" uid="uid://d4n2kk4rks4h3" path="res://assets/menu/Pi7_cropper (7) (1).png" id="13_bgnup"]
+[ext_resource type="Texture2D" uid="uid://cqn5dq2wbxdgc" path="res://assets/level_l3/ChatGPT Image Sep 6, 2025, 01_18_38 PM (1)-fotor-20250907145532.png" id="13_utqry"]
+[ext_resource type="Script" uid="uid://dgukqp6f08usp" path="res://show_button.gd" id="14_367j0"]
+[ext_resource type="AudioStream" uid="uid://bcp5vj1yd7i07" path="res://assets/audio/huh-128934.mp3" id="14_a3xdb"]
+[ext_resource type="Script" uid="uid://c0x88jhs1hbe0" path="res://l_3_rook_2.gd" id="14_siwpi"]
+[ext_resource type="Script" uid="uid://d4gg010iqsnm" path="res://l_3r_00k_3.gd" id="15_0m7xm"]
+[ext_resource type="FontFile" uid="uid://5gvu3du3ognc" path="res://assets/images/Eyad Al-Samman - Ghibli.otf" id="15_xe0u0"]
+[ext_resource type="Script" uid="uid://ba3svkd1t7ky8" path="res://l_3_rook_4.gd" id="16_qoi87"]
+[ext_resource type="Script" uid="uid://cvicosul28er" path="res://l_3_rook_5.gd" id="17_i6w5t"]
+[ext_resource type="Script" uid="uid://wcr0hdoxtcj2" path="res://l_3_rook_6.gd" id="18_l2pgs"]
+[ext_resource type="Texture2D" uid="uid://d066dvcx8p32e" path="res://assets/level_l3/Gemini_Generated_Image_r0q3z6r0q3z6r0q3 (1) (1).png" id="19_2272n"]
+[ext_resource type="Texture2D" uid="uid://16kduye8a8e1" path="res://assets/level_l3/Gemini_Generated_Image_cz4aarcz4 (4).png" id="24_o421a"]
+[ext_resource type="Script" uid="uid://dr7djwbepic8x" path="res://chechpawn.gd" id="25_5flpd"]
+[ext_resource type="Texture2D" uid="uid://cl28211yom0x5" path="res://assets/level_l3/Gemini_Generated_Image_cz4aarcz4 (3).png" id="25_j2bfk"]
+[ext_resource type="AudioStream" uid="uid://cxxx6resm5aci" path="res://assets/audio/bubble-pop-05-323639.mp3" id="25_qbfqj"]
+[ext_resource type="Texture2D" uid="uid://dprhu783k523y" path="res://assets/level_l3/Gemini_Generated_Image_6gz06v6gz (3).png" id="26_5flpd"]
+[ext_resource type="AudioStream" uid="uid://dek7dbjy0vd4o" path="res://assets/audio/bubble-pop-07-351339 (1).mp3" id="26_gr4vk"]
+[ext_resource type="Script" uid="uid://6ke2tqvi0v53" path="res://exit_l_3.gd" id="26_h74q7"]
+[ext_resource type="Texture2D" uid="uid://bx00okq5vwpgf" path="res://assets/level_l3/Gemini_Generated_Image_6gz06v6gz (2).png" id="27_s3kti"]
+[ext_resource type="AudioStream" uid="uid://d5ls141n6jvt" path="res://assets/audio/sci-fi-bubble-pop-89059.mp3" id="27_tnnie"]
+[ext_resource type="Texture2D" uid="uid://jselm6flg0df" path="res://assets/level_l3/Gemini_Generated_Image_cx52l5cx5 (3).png" id="28_gfiq0"]
+[ext_resource type="AudioStream" uid="uid://bl4drqk0tf03g" path="res://assets/audio/bubbles_single2-107640.mp3" id="29_gr4vk"]
+[ext_resource type="Texture2D" uid="uid://cixkmmvsi3u6b" path="res://assets/level_l3/Gemini_Generated_Image_cx52l5cx5 (2).png" id="29_qbfqj"]
+[ext_resource type="Script" uid="uid://bvq0udufls8dj" path="res://winpopsfx.gd" id="30_tnnie"]
+[ext_resource type="Script" uid="uid://cm7wd7x7fnyku" path="res://retry_l_3.gd" id="31_o421a"]
+[ext_resource type="Script" uid="uid://d2tcydphqsp8v" path="res://next_level_4.gd" id="35_5flpd"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_rqrji"]
+radius = 18.0
+height = 36.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bmsap"]
+radius = 13.0
+height = 28.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8x87a"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ci4mn"]
+radius = 18.0
+height = 50.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_sotx7"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ymh28"]
+radius = 19.0
+height = 44.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_0m7xm"]
+radius = 16.0
+height = 32.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_qoi87"]
+radius = 16.0
+height = 32.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_i6w5t"]
+radius = 17.0
+height = 34.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_l2pgs"]
+radius = 15.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_2272n"]
+radius = 16.0
+height = 32.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bs5pn"]
+radius = 17.0
+height = 34.0
+
+[node name="level3" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1151.0
+offset_bottom = 642.0
+script = ExtResource("1_o1pby")
+
+[node name="background_l3" type="Sprite2D" parent="."]
+position = Vector2(575, 393.5)
+scale = Vector2(0.748698, 0.768555)
+texture = ExtResource("1_l2pgs")
+metadata/_edit_lock_ = true
+
+[node name="background_l3sfx" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_5lcx6")
+volume_db = 5.0
+autoplay = true
+parameters/looping = true
+
+[node name="back_L3" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 125.0
+offset_top = 68.0
+offset_right = 226.0
+offset_bottom = 98.0
+texture_normal = ExtResource("3_r45hk")
+texture_pressed = ExtResource("3_r45hk")
+texture_hover = ExtResource("4_h74q7")
+script = ExtResource("5_kgaxw")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="back_L3"]
+stream = ExtResource("6_1qwjn")
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="back_L3"]
+stream = ExtResource("7_1vlh0")
+
+[node name="reset_L3" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 913.0
+offset_top = 77.0
+offset_right = 1014.0
+offset_bottom = 107.0
+texture_normal = ExtResource("5_tqa8r")
+texture_pressed = ExtResource("5_tqa8r")
+texture_hover = ExtResource("6_kgaxw")
+script = ExtResource("8_kgaxw")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="reset_L3"]
+stream = ExtResource("6_1qwjn")
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="reset_L3"]
+stream = ExtResource("7_1vlh0")
+
+[node name="ShowButton" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.946
+anchor_top = 0.056
+anchor_right = 0.969
+anchor_bottom = 0.118
+offset_left = 0.153931
+offset_top = 0.0480003
+offset_right = -0.319092
+offset_bottom = 0.243996
+texture_normal = ExtResource("12_367j0")
+texture_pressed = ExtResource("12_367j0")
+texture_hover = ExtResource("13_bgnup")
+script = ExtResource("14_367j0")
+
+[node name="popupsfx" type="AudioStreamPlayer2D" parent="ShowButton"]
+stream = ExtResource("14_a3xdb")
+
+[node name="PopupText" type="Label" parent="."]
+visible = false
+texture_filter = 1
+layout_mode = 0
+offset_left = 885.0
+offset_top = 127.0
+offset_right = 1166.0
+offset_bottom = 234.0
+theme_override_colors/font_color = Color(1, 0.841757, 0.685863, 1)
+theme_override_fonts/font = ExtResource("15_xe0u0")
+theme_override_font_sizes/font_size = 31
+text = "Replace,  Knight & Rook  using legal chess moves!"
+autowrap_mode = 3
+
+[node name="boardZ__l3" type="Node2D" parent="."]
+position = Vector2(300, 100)
+script = ExtResource("2_qrujo")
+
+[node name="board_l3" type="Sprite2D" parent="boardZ__l3"]
+position = Vector2(267, 227)
+scale = Vector2(0.662109, 0.628906)
+texture = ExtResource("4_2272n")
+
+[node name="L_3knight1" type="Area2D" parent="boardZ__l3" groups=["Knight"]]
+position = Vector2(157, 33)
+script = ExtResource("5_mu84n")
+
+[node name="Sprite2D" type="Sprite2D" parent="boardZ__l3/L_3knight1"]
+position = Vector2(-1.35899e-05, -23)
+scale = Vector2(0.128662, 0.123372)
+texture = ExtResource("6_bs5pn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="boardZ__l3/L_3knight1"]
+shape = SubResource("CapsuleShape2D_rqrji")
+
+[node name="click_l3" type="AudioStreamPlayer" parent="boardZ__l3/L_3knight1"]
+stream = ExtResource("25_qbfqj")
+
+[node name="move_l3" type="AudioStreamPlayer" parent="boardZ__l3/L_3knight1"]
+stream = ExtResource("26_gr4vk")
+
+[node name="wrongmove_l3" type="AudioStreamPlayer" parent="boardZ__l3/L_3knight1"]
+stream = ExtResource("27_tnnie")
+
+[node name="l3kinght2" type="Area2D" parent="boardZ__l3" groups=["Knight"]]
+position = Vector2(165, 117)
+script = ExtResource("7_bmsap")
+
+[node name="Sprite2D" type="Sprite2D" parent="boardZ__l3/l3kinght2"]
+position = Vector2(-12.25, -14.125)
+scale = Vector2(0.121582, 0.114746)
+texture = ExtResource("6_bs5pn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="boardZ__l3/l3kinght2"]
+shape = SubResource("CapsuleShape2D_bmsap")
+
+[node name="click_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3kinght2"]
+stream = ExtResource("25_qbfqj")
+
+[node name="move_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3kinght2"]
+stream = ExtResource("26_gr4vk")
+
+[node name="wrongmove_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3kinght2"]
+stream = ExtResource("27_tnnie")
+
+[node name="l3kinght3" type="Area2D" parent="boardZ__l3" groups=["Knight"]]
+position = Vector2(65, 119)
+script = ExtResource("8_rqrji")
+
+[node name="Sprite2D" type="Sprite2D" parent="boardZ__l3/l3kinght3"]
+position = Vector2(-14, -16)
+scale = Vector2(0.119873, 0.117513)
+texture = ExtResource("6_bs5pn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="boardZ__l3/l3kinght3"]
+shape = SubResource("CapsuleShape2D_8x87a")
+
+[node name="click_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3kinght3"]
+stream = ExtResource("25_qbfqj")
+
+[node name="move_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3kinght3"]
+stream = ExtResource("26_gr4vk")
+
+[node name="wrongmove_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3kinght3"]
+stream = ExtResource("27_tnnie")
+
+[node name="l3knight4" type="Area2D" parent="boardZ__l3" groups=["Knight"]]
+position = Vector2(161, 204)
+script = ExtResource("9_8x87a")
+
+[node name="Sprite2D" type="Sprite2D" parent="boardZ__l3/l3knight4"]
+position = Vector2(-7, -12)
+scale = Vector2(0.120056, 0.120443)
+texture = ExtResource("6_bs5pn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="boardZ__l3/l3knight4"]
+shape = SubResource("CapsuleShape2D_ci4mn")
+
+[node name="click_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3knight4"]
+stream = ExtResource("25_qbfqj")
+
+[node name="move_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3knight4"]
+stream = ExtResource("26_gr4vk")
+
+[node name="wrongmove_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3knight4"]
+stream = ExtResource("27_tnnie")
+
+[node name="l3knight5" type="Area2D" parent="boardZ__l3" groups=["Knight"]]
+position = Vector2(53, 205)
+script = ExtResource("10_ci4mn")
+
+[node name="Sprite2D" type="Sprite2D" parent="boardZ__l3/l3knight5"]
+position = Vector2(-1.99999, -16)
+scale = Vector2(0.12085, 0.123861)
+texture = ExtResource("6_bs5pn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="boardZ__l3/l3knight5"]
+shape = SubResource("CapsuleShape2D_sotx7")
+
+[node name="click_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3knight5"]
+stream = ExtResource("25_qbfqj")
+
+[node name="move_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3knight5"]
+stream = ExtResource("26_gr4vk")
+
+[node name="wrongmove_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3knight5"]
+stream = ExtResource("27_tnnie")
+
+[node name="l3knight6" type="Area2D" parent="boardZ__l3" groups=["Knight"]]
+position = Vector2(54, 297)
+script = ExtResource("11_sotx7")
+
+[node name="Sprite2D" type="Sprite2D" parent="boardZ__l3/l3knight6"]
+position = Vector2(-3.00001, -16.9375)
+scale = Vector2(0.128906, 0.125081)
+texture = ExtResource("6_bs5pn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="boardZ__l3/l3knight6"]
+shape = SubResource("CapsuleShape2D_ymh28")
+
+[node name="click_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3knight6"]
+stream = ExtResource("25_qbfqj")
+
+[node name="move_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3knight6"]
+stream = ExtResource("26_gr4vk")
+
+[node name="wrongmove_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3knight6"]
+stream = ExtResource("27_tnnie")
+
+[node name="l3rook1" type="Area2D" parent="boardZ__l3" groups=["Rook"]]
+position = Vector2(366, 13)
+script = ExtResource("12_7oc4e")
+
+[node name="Sprite2D" type="Sprite2D" parent="boardZ__l3/l3rook1"]
+position = Vector2(-0.999992, -2)
+scale = Vector2(0.157349, 0.138428)
+texture = ExtResource("13_utqry")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="boardZ__l3/l3rook1"]
+shape = SubResource("CapsuleShape2D_0m7xm")
+
+[node name="click_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3rook1"]
+stream = ExtResource("25_qbfqj")
+
+[node name="move_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3rook1"]
+stream = ExtResource("26_gr4vk")
+
+[node name="wrongmove_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3rook1"]
+stream = ExtResource("27_tnnie")
+
+[node name="l3rook2" type="Area2D" parent="boardZ__l3" groups=["Rook"]]
+position = Vector2(364, 109)
+script = ExtResource("14_siwpi")
+
+[node name="Sprite2D" type="Sprite2D" parent="boardZ__l3/l3rook2"]
+position = Vector2(0.999997, -8)
+scale = Vector2(0.157227, 0.137533)
+texture = ExtResource("13_utqry")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="boardZ__l3/l3rook2"]
+shape = SubResource("CapsuleShape2D_qoi87")
+
+[node name="click_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3rook2"]
+stream = ExtResource("25_qbfqj")
+
+[node name="move_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3rook2"]
+stream = ExtResource("26_gr4vk")
+
+[node name="wrongmove_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3rook2"]
+stream = ExtResource("27_tnnie")
+
+[node name="l3r00k3" type="Area2D" parent="boardZ__l3" groups=["Rook"]]
+position = Vector2(467, 115)
+script = ExtResource("15_0m7xm")
+
+[node name="Sprite2D" type="Sprite2D" parent="boardZ__l3/l3r00k3"]
+position = Vector2(-3, -13.5)
+scale = Vector2(0.155884, 0.136068)
+texture = ExtResource("13_utqry")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="boardZ__l3/l3r00k3"]
+shape = SubResource("CapsuleShape2D_i6w5t")
+
+[node name="click_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3r00k3"]
+stream = ExtResource("25_qbfqj")
+
+[node name="move_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3r00k3"]
+stream = ExtResource("26_gr4vk")
+
+[node name="wrongmove_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3r00k3"]
+stream = ExtResource("27_tnnie")
+
+[node name="l3rook4" type="Area2D" parent="boardZ__l3" groups=["Rook"]]
+position = Vector2(369, 203)
+script = ExtResource("16_qoi87")
+
+[node name="Sprite2D" type="Sprite2D" parent="boardZ__l3/l3rook4"]
+position = Vector2(-4.00001, -9.00001)
+scale = Vector2(0.157715, 0.132975)
+texture = ExtResource("13_utqry")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="boardZ__l3/l3rook4"]
+shape = SubResource("CapsuleShape2D_l2pgs")
+
+[node name="click_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3rook4"]
+stream = ExtResource("25_qbfqj")
+
+[node name="move_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3rook4"]
+stream = ExtResource("26_gr4vk")
+
+[node name="wrongmove_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3rook4"]
+stream = ExtResource("27_tnnie")
+
+[node name="l3rook5" type="Area2D" parent="boardZ__l3" groups=["Rook"]]
+position = Vector2(464, 203)
+script = ExtResource("17_i6w5t")
+
+[node name="Sprite2D" type="Sprite2D" parent="boardZ__l3/l3rook5"]
+position = Vector2(1.16825e-05, -8.00001)
+scale = Vector2(0.147339, 0.128255)
+texture = ExtResource("13_utqry")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="boardZ__l3/l3rook5"]
+position = Vector2(-1, 0)
+shape = SubResource("CapsuleShape2D_2272n")
+
+[node name="click_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3rook5"]
+stream = ExtResource("25_qbfqj")
+
+[node name="move_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3rook5"]
+stream = ExtResource("26_gr4vk")
+
+[node name="wrongmove_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3rook5"]
+stream = ExtResource("27_tnnie")
+
+[node name="l3rook6" type="Area2D" parent="boardZ__l3" groups=["Rook"]]
+position = Vector2(467, 290)
+script = ExtResource("18_l2pgs")
+
+[node name="Sprite2D" type="Sprite2D" parent="boardZ__l3/l3rook6"]
+position = Vector2(-2.00002, -2.9375)
+scale = Vector2(0.151733, 0.131592)
+texture = ExtResource("13_utqry")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="boardZ__l3/l3rook6"]
+position = Vector2(-3, -1)
+shape = SubResource("CapsuleShape2D_bs5pn")
+
+[node name="click_sfx" type="AudioStreamPlayer" parent="boardZ__l3/l3rook6"]
+stream = ExtResource("25_qbfqj")
+
+[node name="move_sfxL3" type="AudioStreamPlayer" parent="boardZ__l3/l3rook6"]
+stream = ExtResource("26_gr4vk")
+
+[node name="wrongmove_l3" type="AudioStreamPlayer" parent="boardZ__l3/l3rook6"]
+stream = ExtResource("27_tnnie")
+
+[node name="winpopup_L3" type="Control" parent="."]
+visible = false
+z_index = 3200
+anchors_preset = 0
+
+[node name="winpop_L3" type="Sprite2D" parent="winpopup_L3"]
+position = Vector2(569, 329)
+scale = Vector2(1.30906, 1.28958)
+texture = ExtResource("19_2272n")
+
+[node name="winpopsfx" type="AudioStreamPlayer2D" parent="winpopup_L3"]
+stream = ExtResource("29_gr4vk")
+parameters/looping = false
+script = ExtResource("30_tnnie")
+
+[node name="exit_L3" type="TextureButton" parent="winpopup_L3"]
+layout_mode = 0
+offset_left = 301.0
+offset_top = 422.0
+offset_right = 556.0
+offset_bottom = 497.0
+texture_normal = ExtResource("24_o421a")
+texture_pressed = ExtResource("24_o421a")
+texture_hover = ExtResource("25_j2bfk")
+script = ExtResource("26_h74q7")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="winpopup_L3/exit_L3"]
+stream = ExtResource("6_1qwjn")
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="winpopup_L3/exit_L3"]
+stream = ExtResource("7_1vlh0")
+
+[node name="retry_L3" type="TextureButton" parent="winpopup_L3"]
+layout_mode = 0
+offset_left = 436.0
+offset_top = 298.0
+offset_right = 694.0
+offset_bottom = 373.0
+texture_normal = ExtResource("26_5flpd")
+texture_pressed = ExtResource("26_5flpd")
+texture_hover = ExtResource("27_s3kti")
+script = ExtResource("31_o421a")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="winpopup_L3/retry_L3"]
+stream = ExtResource("6_1qwjn")
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="winpopup_L3/retry_L3"]
+stream = ExtResource("7_1vlh0")
+
+[node name="next_level4" type="TextureButton" parent="winpopup_L3"]
+layout_mode = 0
+offset_left = 591.0
+offset_top = 423.0
+offset_right = 841.0
+offset_bottom = 498.0
+texture_normal = ExtResource("28_gfiq0")
+texture_pressed = ExtResource("28_gfiq0")
+texture_hover = ExtResource("29_qbfqj")
+script = ExtResource("35_5flpd")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="winpopup_L3/next_level4"]
+stream = ExtResource("6_1qwjn")
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="winpopup_L3/next_level4"]
+stream = ExtResource("7_1vlh0")
+
+[node name="chechpawn" type="Control" parent="."]
+visible = false
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("25_5flpd")
+
+[connection signal="button_down" from="back_L3" to="back_L3" method="_on_button_down"]
+[connection signal="mouse_entered" from="back_L3" to="back_L3" method="_on_mouse_entered"]
+[connection signal="pressed" from="back_L3" to="back_L3" method="_on_pressed"]
+[connection signal="button_down" from="reset_L3" to="reset_L3" method="_on_button_down"]
+[connection signal="mouse_entered" from="reset_L3" to="reset_L3" method="_on_mouse_entered"]
+[connection signal="pressed" from="ShowButton" to="." method="_on_button_pressed"]
+[connection signal="draw" from="winpopup_L3/winpopsfx" to="winpopup_L3/winpopsfx" method="_on_draw"]
+[connection signal="button_down" from="winpopup_L3/exit_L3" to="winpopup_L3/exit_L3" method="_on_button_down"]
+[connection signal="mouse_entered" from="winpopup_L3/exit_L3" to="winpopup_L3/exit_L3" method="_on_mouse_entered"]
+[connection signal="pressed" from="winpopup_L3/exit_L3" to="winpopup_L3/exit_L3" method="_on_pressed"]
+[connection signal="button_down" from="winpopup_L3/retry_L3" to="winpopup_L3/retry_L3" method="_on_button_down"]
+[connection signal="mouse_entered" from="winpopup_L3/retry_L3" to="winpopup_L3/retry_L3" method="_on_mouse_entered"]
+[connection signal="pressed" from="winpopup_L3/retry_L3" to="back_L3" method="_on_retry_l_3_pressed"]
+[connection signal="button_down" from="winpopup_L3/next_level4" to="winpopup_L3/next_level4" method="_on_button_down"]
+[connection signal="mouse_entered" from="winpopup_L3/next_level4" to="winpopup_L3/next_level4" method="_on_mouse_entered"]
+[connection signal="pressed" from="winpopup_L3/next_level4" to="winpopup_L3/next_level4" method="_on_pressed"]

@@ -1,0 +1,69 @@
+[gd_scene load_steps=12 format=3 uid="uid://0a4cqmt7suca"]
+
+[ext_resource type="AudioStream" uid="uid://bslb8am5c2wl8" path="res://assets/audio/01-opening-suite_D32d1NOV.mp3" id="1_lwbji"]
+[ext_resource type="Texture2D" uid="uid://cc6wg3162oylr" path="res://assets/detailimg/854-3840x2160-desktop-4k-halo-background.jpg" id="2_c16oi"]
+[ext_resource type="Texture2D" uid="uid://bm4eqt5xcybdr" path="res://assets/detailimg/Gemini_Generated_Image_2aoqjb2ao (1).png" id="3_n4x8e"]
+[ext_resource type="Texture2D" uid="uid://k2nlwygeaw82" path="res://assets/detailimg/Gemini_Generated_Image_1k4ipe1k4 (1).png" id="4_40icn"]
+[ext_resource type="Texture2D" uid="uid://co77ya035l0tf" path="res://assets/detailimg/Gemini_Generated_Image_1k4ipe1k4.png" id="5_xb71b"]
+[ext_resource type="Script" uid="uid://c83xe55etep8q" path="res://exit_l_4.gd" id="6_l2q7t"]
+[ext_resource type="AudioStream" uid="uid://b42jh8xgt5yi2" path="res://assets/audio/robot-walk-82499_fczVRAvW.mp3" id="7_lwbji"]
+[ext_resource type="Script" uid="uid://csmqqf00u2f4n" path="res://audio_stream_player_2d.gd" id="8_b5vqq"]
+[ext_resource type="AudioStream" uid="uid://yoo1pju6ihvq" path="res://assets/audio/futuristic-smg-sound-effect-100378.mp3" id="9_v3s2c"]
+[ext_resource type="Script" uid="uid://c1kexpjpd7wf6" path="res://board_l_7.gd" id="10_dskan"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_r7fqv"]
+
+[node name="LeveL_VII" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="background_L4sfx" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("1_lwbji")
+autoplay = true
+parameters/looping = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(577, 324.5)
+scale = Vector2(0.302604, 0.30787)
+texture = ExtResource("2_c16oi")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D"]
+position = Vector2(-9.91398, -138.045)
+scale = Vector2(2.78792, 3.00387)
+texture = ExtResource("3_n4x8e")
+
+[node name="exit_L4" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 535.0
+offset_top = 461.0
+offset_right = 625.0
+offset_bottom = 551.0
+texture_normal = ExtResource("4_40icn")
+texture_pressed = ExtResource("5_xb71b")
+texture_hover = ExtResource("5_xb71b")
+script = ExtResource("6_l2q7t")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="exit_L4"]
+stream = ExtResource("7_lwbji")
+script = ExtResource("8_b5vqq")
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="exit_L4"]
+stream = ExtResource("9_v3s2c")
+script = ExtResource("8_b5vqq")
+
+[node name="board_l7" type="Node2D" parent="."]
+script = ExtResource("10_dskan")
+
+[node name="boardaim" type="AnimatedSprite2D" parent="board_l7"]
+sprite_frames = SubResource("SpriteFrames_r7fqv")
+
+[node name="boardimg5" type="Sprite2D" parent="board_l7"]
+
+[connection signal="button_down" from="exit_L4" to="exit_L4" method="_on_button_down"]
+[connection signal="mouse_entered" from="exit_L4" to="exit_L4" method="_on_mouse_entered"]
+[connection signal="pressed" from="exit_L4" to="exit_L4" method="_on_pressed"]
+[connection signal="finished" from="exit_L4/AudioStreamPlayer2D2" to="exit_L4" method="_on_audio_stream_player_2d_finished"]

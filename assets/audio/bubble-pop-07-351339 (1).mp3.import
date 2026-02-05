@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dek7dbjy0vd4o"
+path="res://.godot/imported/bubble-pop-07-351339 (1).mp3-f060be63461dc3d8f455a9f74cbc0bbd.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/bubble-pop-07-351339 (1).mp3"
+dest_files=["res://.godot/imported/bubble-pop-07-351339 (1).mp3-f060be63461dc3d8f455a9f74cbc0bbd.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

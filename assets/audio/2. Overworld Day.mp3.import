@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://7oe3kbgig0is"
+path="res://.godot/imported/2. Overworld Day.mp3-8f3da3216ce310821a4797097cea1217.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/2. Overworld Day.mp3"
+dest_files=["res://.godot/imported/2. Overworld Day.mp3-8f3da3216ce310821a4797097cea1217.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

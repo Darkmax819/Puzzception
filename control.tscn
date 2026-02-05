@@ -1,0 +1,49 @@
+[gd_scene load_steps=7 format=3 uid="uid://dtk5fl41b078i"]
+
+[ext_resource type="Script" uid="uid://2psvqvkwbwf0" path="res://control.gd" id="1_0fbet"]
+[ext_resource type="Texture2D" uid="uid://di4v8xtebqxj1" path="res://assets/images/YOU WIN.png" id="2_fj5cn"]
+[ext_resource type="Texture2D" uid="uid://cnhlxbcolwdtx" path="res://assets/images/YOU WIN (1) (1).png" id="3_iy58a"]
+[ext_resource type="Script" uid="uid://cuvnol1h6ltap" path="res://nextlevel.gd" id="4_6a6wx"]
+[ext_resource type="Script" uid="uid://dc3c8b7242802" path="res://retry.gd" id="5_sky72"]
+[ext_resource type="Script" uid="uid://biuoe7n4xecbp" path="res://exit.gd" id="6_0ytqx"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_0fbet")
+
+[node name="YouWin" type="Sprite2D" parent="."]
+position = Vector2(594, 334)
+scale = Vector2(0.654622, 0.528809)
+texture = ExtResource("2_fj5cn")
+
+[node name="nextlevel" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = -75.0
+offset_top = 291.0
+offset_right = 268.0
+offset_bottom = 391.0
+texture_normal = ExtResource("3_iy58a")
+script = ExtResource("4_6a6wx")
+
+[node name="Retry" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 140.0
+offset_top = 415.0
+offset_right = 392.0
+offset_bottom = 475.0
+script = ExtResource("5_sky72")
+
+[node name="exit" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 1068.0
+offset_top = 399.0
+offset_right = 1218.0
+offset_bottom = 479.0
+script = ExtResource("6_0ytqx")
+
+[connection signal="pressed" from="nextlevel" to="nextlevel" method="_on_pressed"]
+[connection signal="pressed" from="Retry" to="." method="_on_retry_pressed"]
+[connection signal="pressed" from="exit" to="." method="_on_exit_pressed"]

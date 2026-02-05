@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://e12wjfn1j1lr"
+path="res://.godot/imported/1 - Salutations.mp3-f1159aee998537dcf12cf388ec0bd44d.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/1 - Salutations.mp3"
+dest_files=["res://.godot/imported/1 - Salutations.mp3-f1159aee998537dcf12cf388ec0bd44d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

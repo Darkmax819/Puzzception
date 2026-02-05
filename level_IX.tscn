@@ -1,0 +1,676 @@
+[gd_scene load_steps=55 format=3 uid="uid://8ayyg25w32c8"]
+
+[ext_resource type="Script" uid="uid://vevc2sd3w470" path="res://level_ix.gd" id="1_affsw"]
+[ext_resource type="AudioStream" uid="uid://se0x8p3x8flm" path="res://assets/level_7/1-01 Dracula's Theme.mp3" id="2_d3jvn"]
+[ext_resource type="Texture2D" uid="uid://cc3k4oey8ofrf" path="res://assets/level_IX/Gemini_Generated_Image_4j8w1z4j8w1z4j8w-fotor-2025100618101.png" id="3_db0pe"]
+[ext_resource type="Texture2D" uid="uid://ntrn74cpgy6q" path="res://assets/level_IX/Gemini_Generated_Image_bbhiuvbbh (1).png" id="4_di2sg"]
+[ext_resource type="Texture2D" uid="uid://lha218bjsx1s" path="res://assets/level_IX/Gemini_Generated_Image_bbhiuvbbh (2).png" id="5_iqdlp"]
+[ext_resource type="Script" uid="uid://bbrpcikqshewh" path="res://backbot_l_2.gd" id="6_kofvl"]
+[ext_resource type="AudioStream" uid="uid://b406fobxuyvec" path="res://assets/audio/violent-sword-slice-2-393841.mp3" id="8_ccqmv"]
+[ext_resource type="Texture2D" uid="uid://bt5uo6rbel5in" path="res://assets/level_IX/Gemini_Generated_Image_411vz2411 (1).png" id="9_0oiva"]
+[ext_resource type="Script" uid="uid://ph6l1g0wjta0" path="res://restbut_l_8.gd" id="10_cehie"]
+[ext_resource type="Texture2D" uid="uid://b74ybv5jbqm5b" path="res://assets/level_IX/Gemini_Generated_Image_411vz2411 (2).png" id="10_wtty1"]
+[ext_resource type="AudioStream" uid="uid://dxi0ltueilqht" path="res://assets/audio/pencil-44822.mp3" id="12_hcots"]
+[ext_resource type="AudioStream" uid="uid://b8t7yaye6aoa2" path="res://assets/audio/breaking-a-pencil-98055_w8fJD98S.mp3" id="13_ent7y"]
+[ext_resource type="Texture2D" uid="uid://bu8k3ooj5skx2" path="res://assets/menu/Pi7_cropper (7) (2).png" id="13_iqdlp"]
+[ext_resource type="Texture2D" uid="uid://d4n2kk4rks4h3" path="res://assets/menu/Pi7_cropper (7) (1).png" id="14_0oiva"]
+[ext_resource type="Script" uid="uid://dgukqp6f08usp" path="res://show_button.gd" id="15_wtty1"]
+[ext_resource type="AudioStream" uid="uid://bcp5vj1yd7i07" path="res://assets/audio/huh-128934.mp3" id="16_5gqro"]
+[ext_resource type="FontFile" uid="uid://5gvu3du3ognc" path="res://assets/images/Eyad Al-Samman - Ghibli.otf" id="16_r2rh4"]
+[ext_resource type="Script" uid="uid://di6ynlktpifyu" path="res://board_ix.gd" id="17_xsogr"]
+[ext_resource type="Texture2D" uid="uid://dngnsrtsfkx4x" path="res://assets/level_IX/Gemini_Generated_Image_r6unjcr6u.png" id="18_iqdlp"]
+[ext_resource type="Script" uid="uid://ccdd2apxod2wy" path="res://pawn_1.gd" id="19_db0pe"]
+[ext_resource type="Texture2D" uid="uid://okqyljfx62wp" path="res://assets/level_IX/Gemini_Generated_Image_2inxai2in-fotor-2025100618229.png" id="20_db0pe"]
+[ext_resource type="AudioStream" uid="uid://b7rhuhoiqw0k5" path="res://assets/audio/pencil-write-73431_c4RQd9hP.mp3" id="22_hcots"]
+[ext_resource type="AudioStream" uid="uid://c3ph8xth0artt" path="res://assets/audio/pencil-write-73431_B7qr422V.mp3" id="23_os5ev"]
+[ext_resource type="Texture2D" uid="uid://d3pr82rtidnda" path="res://assets/level_IX/Gemini_Generated_Image_vvonx3vvo.png" id="23_wtty1"]
+[ext_resource type="Texture2D" uid="uid://idulq414e4ov" path="res://assets/level_IX/Gemini_Generated_Image_nmmgtwnmm.png" id="24_5gqro"]
+[ext_resource type="Script" uid="uid://ctg7ak5nkdv7s" path="res://pawn_2.gd" id="24_d6q1u"]
+[ext_resource type="Script" uid="uid://d1tyb7ub76wax" path="res://pawn_3.gd" id="25_6fnu1"]
+[ext_resource type="Texture2D" uid="uid://cfo6adnxwm7ia" path="res://assets/level_IX/Gemini_Generated_Image_qhx245qhx.png" id="25_xsogr"]
+[ext_resource type="Script" uid="uid://bestdv04vm121" path="res://pawn_4.gd" id="26_u43a3"]
+[ext_resource type="Texture2D" uid="uid://bhr2b103xinwn" path="res://assets/level_IX/Gemini_Generated_Image_rmw5pbrmw.png" id="26_xe6e2"]
+[ext_resource type="Script" uid="uid://bv3lf7bhk0jj5" path="res://bishop_1_8.gd" id="27_r13tj"]
+[ext_resource type="Script" uid="uid://bedd218ku1xjy" path="res://bishop_2_8.gd" id="29_7w6y4"]
+[ext_resource type="Script" uid="uid://cv1jjwlywvw6a" path="res://bishop_3_8.gd" id="30_y2mxy"]
+[ext_resource type="Script" uid="uid://1y24shdijj22" path="res://bishop_4_8.gd" id="31_xj2d6"]
+[ext_resource type="Script" uid="uid://cwak8wgbds65u" path="res://rook_1_8.gd" id="32_t0rqc"]
+[ext_resource type="Script" uid="uid://dtpywfuj5egp7" path="res://rook_2_8.gd" id="34_cehie"]
+[ext_resource type="Script" uid="uid://bh3aoes12kx5r" path="res://rook_3_8.gd" id="35_r2rh4"]
+[ext_resource type="Script" uid="uid://b2mls4dqnur85" path="res://rook_4_8.gd" id="36_hcots"]
+[ext_resource type="Script" uid="uid://c72n0f6gwf5t4" path="res://wpawn_1_8.gd" id="37_ent7y"]
+[ext_resource type="Script" uid="uid://b2d7egmuyb2aq" path="res://wpawn_2_8.gd" id="39_lgh6g"]
+[ext_resource type="Script" uid="uid://b3u4ixn6663sw" path="res://wpawn_3_8.gd" id="40_os5ev"]
+[ext_resource type="Script" uid="uid://272g7rp8fdgc" path="res://knight_1_8.gd" id="41_i7spu"]
+[ext_resource type="Texture2D" uid="uid://d4a31kor2yesp" path="res://assets/level_IX/Gemini_Generated_Image_604jwp604.png" id="43_r2rh4"]
+[ext_resource type="AudioStream" uid="uid://1uynmgvar4a" path="res://assets/audio/fiery-whistle-firework-missile-explodes-in-the-night-sky-258872.mp3" id="44_ent7y"]
+[ext_resource type="Texture2D" uid="uid://b16qaqqyc55pf" path="res://assets/level_IX/Gemini_Generated_Image_eezkrreez (2).png" id="44_hcots"]
+[ext_resource type="Texture2D" uid="uid://bjqraqg3r81cw" path="res://assets/level_IX/Gemini_Generated_Image_eezkrreez (1).png" id="45_ent7y"]
+[ext_resource type="Script" uid="uid://biuoe7n4xecbp" path="res://exit.gd" id="46_lgh6g"]
+[ext_resource type="Texture2D" uid="uid://ded5e841c01vx" path="res://assets/level_IX/Gemini_Generated_Image_iezbvmiez (2).png" id="47_os5ev"]
+[ext_resource type="Texture2D" uid="uid://vj1op8pyhg2q" path="res://assets/level_IX/Gemini_Generated_Image_iezbvmiez (1).png" id="48_i7spu"]
+[ext_resource type="Script" uid="uid://bmwq036rftmyj" path="res://retryl_2.gd" id="49_677h3"]
+[ext_resource type="Texture2D" uid="uid://d0thnyn1pk404" path="res://assets/level_IX/Gemini_Generated_Image_j3cgy8j3c (2).png" id="50_cemn8"]
+[ext_resource type="Texture2D" uid="uid://b68vhbjp6xjwg" path="res://assets/level_IX/Gemini_Generated_Image_j3cgy8j3c (1).png" id="51_8a6qy"]
+[ext_resource type="Script" uid="uid://50yue3arh5x3" path="res://nextlevell_8.gd" id="52_r2rh4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_di2sg"]
+
+[node name="level_IX" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_affsw")
+
+[node name="background_L4sfx" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_d3jvn")
+autoplay = true
+parameters/looping = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(576.5, 324.5)
+scale = Vector2(0.862351, 0.858073)
+texture = ExtResource("3_db0pe")
+
+[node name="backbot_l2" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 79.0
+offset_top = 74.0
+offset_right = 139.0
+offset_bottom = 134.0
+texture_normal = ExtResource("5_iqdlp")
+texture_pressed = ExtResource("4_di2sg")
+texture_hover = ExtResource("4_di2sg")
+script = ExtResource("6_kofvl")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="backbot_l2"]
+position = Vector2(8, -23)
+stream = ExtResource("13_ent7y")
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="backbot_l2"]
+position = Vector2(-58, -39)
+stream = ExtResource("13_ent7y")
+
+[node name="restbutL8" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 850.0
+offset_top = 119.0
+offset_right = 916.0
+offset_bottom = 219.0
+texture_normal = ExtResource("10_wtty1")
+texture_pressed = ExtResource("9_0oiva")
+texture_hover = ExtResource("9_0oiva")
+script = ExtResource("10_cehie")
+
+[node name="reset_L2sfx" type="AudioStreamPlayer2D" parent="restbutL8"]
+stream = ExtResource("12_hcots")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="restbutL8"]
+position = Vector2(17.5156, 40.8536)
+stream = ExtResource("13_ent7y")
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="restbutL8"]
+position = Vector2(23, 5)
+stream = ExtResource("8_ccqmv")
+
+[node name="ShowButton" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.943
+anchor_top = 0.066
+anchor_right = 0.96
+anchor_bottom = 0.128
+offset_left = -3.33606
+offset_top = 0.231998
+offset_right = 3.07996
+offset_bottom = 0.117996
+texture_normal = ExtResource("13_iqdlp")
+texture_pressed = ExtResource("13_iqdlp")
+texture_hover = ExtResource("14_0oiva")
+script = ExtResource("15_wtty1")
+
+[node name="popupsfx" type="AudioStreamPlayer2D" parent="ShowButton"]
+stream = ExtResource("16_5gqro")
+
+[node name="PopupText" type="Label" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 907.0
+offset_top = 90.0
+offset_right = 1162.0
+offset_bottom = 265.0
+theme_override_colors/font_color = Color(0, 0, 0, 0.788235)
+theme_override_fonts/font = ExtResource("16_r2rh4")
+theme_override_font_sizes/font_size = 31
+text = "Capture, the 4 Pawns by Knight using legal chess moves!"
+autowrap_mode = 3
+
+[node name="board_IX" type="Node2D" parent="."]
+position = Vector2(448, 155)
+script = ExtResource("17_xsogr")
+
+[node name="boardimg_IX" type="Sprite2D" parent="board_IX"]
+position = Vector2(158.516, 171.854)
+scale = Vector2(0.619386, 0.548216)
+texture = ExtResource("18_iqdlp")
+
+[node name="pawn1" type="Area2D" parent="board_IX" groups=["pawn"]]
+position = Vector2(41.5156, 0.853638)
+script = ExtResource("19_db0pe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="board_IX/pawn1"]
+position = Vector2(1.00006, 32)
+scale = Vector2(0.843751, 0.805951)
+shape = SubResource("RectangleShape2D_di2sg")
+
+[node name="pawn1_8img" type="Sprite2D" parent="board_IX/pawn1"]
+position = Vector2(-16, 9)
+scale = Vector2(0.173083, 0.15522)
+texture = ExtResource("20_db0pe")
+offset = Vector2(79.2424, 3.79373)
+
+[node name="click_sfx" type="AudioStreamPlayer2D" parent="board_IX/pawn1"]
+position = Vector2(11, 55)
+stream = ExtResource("22_hcots")
+
+[node name="move_sfx" type="AudioStreamPlayer2D" parent="board_IX/pawn1"]
+position = Vector2(4, 17)
+stream = ExtResource("13_ent7y")
+
+[node name="wrongmove_sfx" type="AudioStreamPlayer2D" parent="board_IX/pawn1"]
+position = Vector2(11, 55)
+stream = ExtResource("23_os5ev")
+
+[node name="pawn2" type="Area2D" parent="board_IX" groups=["pawn"]]
+position = Vector2(200.516, 0.853638)
+script = ExtResource("24_d6q1u")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="board_IX/pawn2"]
+position = Vector2(1.00006, 32)
+scale = Vector2(0.843751, 0.805951)
+shape = SubResource("RectangleShape2D_di2sg")
+
+[node name="wrook" type="Sprite2D" parent="board_IX/pawn2"]
+position = Vector2(-14.0689, 6.82794)
+scale = Vector2(0.164224, 0.164001)
+texture = ExtResource("20_db0pe")
+offset = Vector2(79.2424, 3.79373)
+
+[node name="click_sfx" type="AudioStreamPlayer2D" parent="board_IX/pawn2"]
+position = Vector2(0, 36)
+stream = ExtResource("22_hcots")
+
+[node name="move_sfx" type="AudioStreamPlayer2D" parent="board_IX/pawn2"]
+position = Vector2(-8, 37)
+stream = ExtResource("13_ent7y")
+
+[node name="wrongmove_sfx" type="AudioStreamPlayer2D" parent="board_IX/pawn2"]
+position = Vector2(3, 52)
+stream = ExtResource("23_os5ev")
+
+[node name="pawn3" type="Area2D" parent="board_IX" groups=["pawn"]]
+position = Vector2(118.516, 5.85364)
+script = ExtResource("25_6fnu1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="board_IX/pawn3"]
+position = Vector2(1.00006, 32)
+scale = Vector2(0.843751, 0.805951)
+shape = SubResource("RectangleShape2D_di2sg")
+
+[node name="wrook" type="Sprite2D" parent="board_IX/pawn3"]
+position = Vector2(-12.149, 2.86918)
+scale = Vector2(0.167803, 0.155732)
+texture = ExtResource("20_db0pe")
+offset = Vector2(79.2424, 3.79373)
+
+[node name="click_sfx" type="AudioStreamPlayer2D" parent="board_IX/pawn3"]
+position = Vector2(1, 37)
+stream = ExtResource("22_hcots")
+
+[node name="move_sfx" type="AudioStreamPlayer2D" parent="board_IX/pawn3"]
+position = Vector2(1, 27)
+stream = ExtResource("13_ent7y")
+
+[node name="wrongmove_sfx" type="AudioStreamPlayer2D" parent="board_IX/pawn3"]
+position = Vector2(3, 52)
+stream = ExtResource("23_os5ev")
+
+[node name="pawn4" type="Area2D" parent="board_IX" groups=["pawn"]]
+position = Vector2(277.516, 1.85364)
+script = ExtResource("26_u43a3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="board_IX/pawn4"]
+position = Vector2(1.00006, 32)
+scale = Vector2(0.843751, 0.805951)
+shape = SubResource("RectangleShape2D_di2sg")
+
+[node name="wrook" type="Sprite2D" parent="board_IX/pawn4"]
+position = Vector2(-13.5156, 5.14636)
+scale = Vector2(0.168718, 0.15988)
+texture = ExtResource("20_db0pe")
+offset = Vector2(79.2424, 3.79373)
+
+[node name="click_sfx" type="AudioStreamPlayer2D" parent="board_IX/pawn4"]
+position = Vector2(3, 31)
+stream = ExtResource("22_hcots")
+
+[node name="move_sfx" type="AudioStreamPlayer2D" parent="board_IX/pawn4"]
+position = Vector2(1, 27)
+stream = ExtResource("13_ent7y")
+
+[node name="wrongmove_sfx" type="AudioStreamPlayer2D" parent="board_IX/pawn4"]
+position = Vector2(3, 52)
+stream = ExtResource("23_os5ev")
+
+[node name="bishop1_8" type="Area2D" parent="board_IX"]
+position = Vector2(277.516, 137.854)
+script = ExtResource("27_r13tj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="board_IX/bishop1_8"]
+position = Vector2(1.00006, 32)
+scale = Vector2(0.843751, 0.805951)
+shape = SubResource("RectangleShape2D_di2sg")
+
+[node name="wrook" type="Sprite2D" parent="board_IX/bishop1_8"]
+position = Vector2(-14, 12)
+scale = Vector2(0.157724, 0.158926)
+texture = ExtResource("23_wtty1")
+offset = Vector2(79.2424, 3.79373)
+
+[node name="click_sfx" type="AudioStreamPlayer2D" parent="board_IX/bishop1_8"]
+position = Vector2(0, 36)
+stream = ExtResource("22_hcots")
+
+[node name="move_sfx" type="AudioStreamPlayer2D" parent="board_IX/bishop1_8"]
+position = Vector2(1, 27)
+stream = ExtResource("13_ent7y")
+
+[node name="wrongmove_sfx" type="AudioStreamPlayer2D" parent="board_IX/bishop1_8"]
+position = Vector2(3, 52)
+stream = ExtResource("23_os5ev")
+
+[node name="bishop2_8" type="Area2D" parent="board_IX"]
+position = Vector2(197.516, 136.854)
+script = ExtResource("29_7w6y4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="board_IX/bishop2_8"]
+position = Vector2(1.00006, 32)
+scale = Vector2(0.843751, 0.805951)
+shape = SubResource("RectangleShape2D_di2sg")
+
+[node name="wrook" type="Sprite2D" parent="board_IX/bishop2_8"]
+position = Vector2(-13, 16)
+scale = Vector2(0.157724, 0.158926)
+texture = ExtResource("23_wtty1")
+offset = Vector2(79.2424, 3.79373)
+
+[node name="click_sfx" type="AudioStreamPlayer2D" parent="board_IX/bishop2_8"]
+position = Vector2(0, 36)
+stream = ExtResource("22_hcots")
+
+[node name="move_sfx" type="AudioStreamPlayer2D" parent="board_IX/bishop2_8"]
+position = Vector2(1, 27)
+stream = ExtResource("13_ent7y")
+
+[node name="wrongmove_sfx" type="AudioStreamPlayer2D" parent="board_IX/bishop2_8"]
+position = Vector2(3, 52)
+stream = ExtResource("23_os5ev")
+
+[node name="bishop3_8" type="Area2D" parent="board_IX"]
+position = Vector2(113.516, 133.854)
+script = ExtResource("30_y2mxy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="board_IX/bishop3_8"]
+position = Vector2(1.00006, 32)
+scale = Vector2(0.843751, 0.805951)
+shape = SubResource("RectangleShape2D_di2sg")
+
+[node name="wrook" type="Sprite2D" parent="board_IX/bishop3_8"]
+position = Vector2(-10, 16)
+scale = Vector2(0.157724, 0.158926)
+texture = ExtResource("23_wtty1")
+offset = Vector2(79.2424, 3.79373)
+
+[node name="click_sfx" type="AudioStreamPlayer2D" parent="board_IX/bishop3_8"]
+position = Vector2(0, 36)
+stream = ExtResource("22_hcots")
+
+[node name="move_sfx" type="AudioStreamPlayer2D" parent="board_IX/bishop3_8"]
+position = Vector2(1, 27)
+stream = ExtResource("13_ent7y")
+
+[node name="wrongmove_sfx" type="AudioStreamPlayer2D" parent="board_IX/bishop3_8"]
+position = Vector2(3, 52)
+stream = ExtResource("23_os5ev")
+
+[node name="bishop4_8" type="Area2D" parent="board_IX"]
+position = Vector2(35.5156, 141.854)
+script = ExtResource("31_xj2d6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="board_IX/bishop4_8"]
+position = Vector2(1.00006, 32)
+scale = Vector2(0.843751, 0.805951)
+shape = SubResource("RectangleShape2D_di2sg")
+
+[node name="wrook" type="Sprite2D" parent="board_IX/bishop4_8"]
+position = Vector2(-8, 9)
+scale = Vector2(0.157724, 0.158926)
+texture = ExtResource("23_wtty1")
+offset = Vector2(79.2424, 3.79373)
+
+[node name="click_sfx" type="AudioStreamPlayer2D" parent="board_IX/bishop4_8"]
+position = Vector2(0, 36)
+stream = ExtResource("22_hcots")
+
+[node name="move_sfx" type="AudioStreamPlayer2D" parent="board_IX/bishop4_8"]
+position = Vector2(1, 27)
+stream = ExtResource("13_ent7y")
+
+[node name="wrongmove_sfx" type="AudioStreamPlayer2D" parent="board_IX/bishop4_8"]
+position = Vector2(3, 52)
+stream = ExtResource("23_os5ev")
+
+[node name="rook1_8" type="Area2D" parent="board_IX"]
+position = Vector2(275.516, 210.854)
+script = ExtResource("32_t0rqc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="board_IX/rook1_8"]
+position = Vector2(1.00006, 32)
+scale = Vector2(0.843751, 0.805951)
+shape = SubResource("RectangleShape2D_di2sg")
+
+[node name="wrook" type="Sprite2D" parent="board_IX/rook1_8"]
+position = Vector2(-8, 10)
+scale = Vector2(0.157724, 0.152961)
+texture = ExtResource("24_5gqro")
+offset = Vector2(79.2424, 3.79373)
+
+[node name="click_sfx" type="AudioStreamPlayer2D" parent="board_IX/rook1_8"]
+position = Vector2(0, 36)
+stream = ExtResource("22_hcots")
+
+[node name="move_sfx" type="AudioStreamPlayer2D" parent="board_IX/rook1_8"]
+position = Vector2(1, 27)
+stream = ExtResource("13_ent7y")
+
+[node name="wrongmove_sfx" type="AudioStreamPlayer2D" parent="board_IX/rook1_8"]
+position = Vector2(3, 52)
+stream = ExtResource("23_os5ev")
+
+[node name="rook2_8" type="Area2D" parent="board_IX"]
+position = Vector2(195.516, 201.854)
+script = ExtResource("34_cehie")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="board_IX/rook2_8"]
+position = Vector2(1.00006, 32)
+scale = Vector2(0.843751, 0.805951)
+shape = SubResource("RectangleShape2D_di2sg")
+
+[node name="wrook" type="Sprite2D" parent="board_IX/rook2_8"]
+position = Vector2(-13, 17)
+scale = Vector2(0.158792, 0.158926)
+texture = ExtResource("24_5gqro")
+offset = Vector2(79.2424, 3.79373)
+
+[node name="click_sfx" type="AudioStreamPlayer2D" parent="board_IX/rook2_8"]
+position = Vector2(9, 40)
+stream = ExtResource("22_hcots")
+
+[node name="move_sfx" type="AudioStreamPlayer2D" parent="board_IX/rook2_8"]
+position = Vector2(1, 27)
+stream = ExtResource("13_ent7y")
+
+[node name="wrongmove_sfx" type="AudioStreamPlayer2D" parent="board_IX/rook2_8"]
+position = Vector2(3, 52)
+stream = ExtResource("23_os5ev")
+
+[node name="rook3_8" type="Area2D" parent="board_IX"]
+position = Vector2(118.516, 205.854)
+script = ExtResource("35_r2rh4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="board_IX/rook3_8"]
+position = Vector2(1.00006, 32)
+scale = Vector2(0.843751, 0.805951)
+shape = SubResource("RectangleShape2D_di2sg")
+
+[node name="wrook" type="Sprite2D" parent="board_IX/rook3_8"]
+position = Vector2(-14, 12)
+scale = Vector2(0.157724, 0.158926)
+texture = ExtResource("24_5gqro")
+offset = Vector2(79.2424, 3.79373)
+
+[node name="click_sfx" type="AudioStreamPlayer2D" parent="board_IX/rook3_8"]
+position = Vector2(0, 36)
+stream = ExtResource("22_hcots")
+
+[node name="move_sfx" type="AudioStreamPlayer2D" parent="board_IX/rook3_8"]
+position = Vector2(1, 27)
+stream = ExtResource("13_ent7y")
+
+[node name="wrongmove_sfx" type="AudioStreamPlayer2D" parent="board_IX/rook3_8"]
+position = Vector2(3, 52)
+stream = ExtResource("23_os5ev")
+
+[node name="rook4_8" type="Area2D" parent="board_IX"]
+position = Vector2(38.5156, 208.854)
+script = ExtResource("36_hcots")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="board_IX/rook4_8"]
+position = Vector2(1.00006, 32)
+scale = Vector2(0.843751, 0.805951)
+shape = SubResource("RectangleShape2D_di2sg")
+
+[node name="wrook" type="Sprite2D" parent="board_IX/rook4_8"]
+position = Vector2(-11, 10)
+scale = Vector2(0.157865, 0.154017)
+texture = ExtResource("24_5gqro")
+offset = Vector2(79.2424, 3.79373)
+
+[node name="click_sfx" type="AudioStreamPlayer2D" parent="board_IX/rook4_8"]
+position = Vector2(0, 36)
+stream = ExtResource("22_hcots")
+
+[node name="move_sfx" type="AudioStreamPlayer2D" parent="board_IX/rook4_8"]
+position = Vector2(1, 27)
+stream = ExtResource("13_ent7y")
+
+[node name="wrongmove_sfx" type="AudioStreamPlayer2D" parent="board_IX/rook4_8"]
+position = Vector2(3, 52)
+stream = ExtResource("23_os5ev")
+
+[node name="wpawn1_8" type="Area2D" parent="board_IX"]
+position = Vector2(37.5156, 284.854)
+script = ExtResource("37_ent7y")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="board_IX/wpawn1_8"]
+position = Vector2(1.00006, 32)
+scale = Vector2(0.843751, 0.805951)
+shape = SubResource("RectangleShape2D_di2sg")
+
+[node name="wrook" type="Sprite2D" parent="board_IX/wpawn1_8"]
+position = Vector2(-9.00001, 3.00001)
+scale = Vector2(0.158596, 0.149419)
+texture = ExtResource("25_xsogr")
+offset = Vector2(79.2424, 3.79373)
+
+[node name="clicksfx" type="AudioStreamPlayer2D" parent="board_IX/wpawn1_8"]
+position = Vector2(0, 36)
+stream = ExtResource("22_hcots")
+
+[node name="movesfx" type="AudioStreamPlayer2D" parent="board_IX/wpawn1_8"]
+position = Vector2(1, 27)
+stream = ExtResource("13_ent7y")
+
+[node name="wrongmovesfx" type="AudioStreamPlayer2D" parent="board_IX/wpawn1_8"]
+position = Vector2(3, 52)
+stream = ExtResource("23_os5ev")
+
+[node name="wpawn2_8" type="Area2D" parent="board_IX"]
+position = Vector2(116.516, 282.854)
+script = ExtResource("39_lgh6g")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="board_IX/wpawn2_8"]
+position = Vector2(1.00006, 32)
+scale = Vector2(0.843751, 0.805951)
+shape = SubResource("RectangleShape2D_di2sg")
+
+[node name="wrook" type="Sprite2D" parent="board_IX/wpawn2_8"]
+position = Vector2(-11, 5)
+scale = Vector2(0.169184, 0.153424)
+texture = ExtResource("25_xsogr")
+offset = Vector2(79.2424, 3.79373)
+
+[node name="clicksfx" type="AudioStreamPlayer2D" parent="board_IX/wpawn2_8"]
+position = Vector2(0, 36)
+stream = ExtResource("22_hcots")
+
+[node name="movesfx" type="AudioStreamPlayer2D" parent="board_IX/wpawn2_8"]
+position = Vector2(1, 27)
+stream = ExtResource("13_ent7y")
+
+[node name="wrongmovesfx" type="AudioStreamPlayer2D" parent="board_IX/wpawn2_8"]
+position = Vector2(-2, 21)
+stream = ExtResource("23_os5ev")
+
+[node name="wpawn3_8" type="Area2D" parent="board_IX"]
+position = Vector2(195.516, 278.854)
+script = ExtResource("40_os5ev")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="board_IX/wpawn3_8"]
+position = Vector2(1.00006, 32)
+scale = Vector2(0.843751, 0.805951)
+shape = SubResource("RectangleShape2D_di2sg")
+
+[node name="wrook" type="Sprite2D" parent="board_IX/wpawn3_8"]
+position = Vector2(-10.7962, 12)
+scale = Vector2(0.16139, 0.148359)
+texture = ExtResource("25_xsogr")
+offset = Vector2(79.2424, 3.79373)
+
+[node name="clicksfx" type="AudioStreamPlayer2D" parent="board_IX/wpawn3_8"]
+position = Vector2(11, 44)
+stream = ExtResource("22_hcots")
+
+[node name="movesfx" type="AudioStreamPlayer2D" parent="board_IX/wpawn3_8"]
+position = Vector2(5, 55)
+stream = ExtResource("13_ent7y")
+
+[node name="wrongmovesfx" type="AudioStreamPlayer2D" parent="board_IX/wpawn3_8"]
+position = Vector2(8, 56)
+stream = ExtResource("23_os5ev")
+
+[node name="knight1_8" type="Area2D" parent="board_IX" groups=["pawn"]]
+position = Vector2(279.516, 354.854)
+script = ExtResource("41_i7spu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="board_IX/knight1_8"]
+position = Vector2(1.00006, 32)
+scale = Vector2(0.843751, 0.805951)
+shape = SubResource("RectangleShape2D_di2sg")
+
+[node name="wrook" type="Sprite2D" parent="board_IX/knight1_8"]
+position = Vector2(-14, -0.999987)
+scale = Vector2(0.146777, 0.143468)
+texture = ExtResource("26_xe6e2")
+offset = Vector2(79.2424, 3.79373)
+
+[node name="clicksfx" type="AudioStreamPlayer2D" parent="board_IX/knight1_8"]
+position = Vector2(0, 36)
+stream = ExtResource("13_ent7y")
+
+[node name="movestepsfx" type="AudioStreamPlayer2D" parent="board_IX/knight1_8"]
+position = Vector2(12, 27)
+stream = ExtResource("22_hcots")
+
+[node name="wrongmovesfx" type="AudioStreamPlayer2D" parent="board_IX/knight1_8"]
+position = Vector2(3, 52)
+stream = ExtResource("23_os5ev")
+
+[node name="capturesfx" type="AudioStreamPlayer2D" parent="board_IX/knight1_8"]
+stream = ExtResource("8_ccqmv")
+
+[node name="winpop_8" type="Control" parent="board_IX"]
+visible = false
+z_index = 4096
+layout_mode = 3
+anchors_preset = 0
+
+[node name="winpopup_l2img" type="Sprite2D" parent="board_IX/winpop_8"]
+position = Vector2(157, 168)
+scale = Vector2(0.709473, 0.561135)
+texture = ExtResource("43_r2rh4")
+
+[node name="win_sfx" type="AudioStreamPlayer2D" parent="board_IX/winpop_8"]
+position = Vector2(37, 148)
+stream = ExtResource("44_ent7y")
+parameters/looping = true
+
+[node name="exitl2" type="TextureButton" parent="board_IX/winpop_8"]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 346.0
+offset_right = 126.0
+offset_bottom = 441.0
+texture_normal = ExtResource("44_hcots")
+texture_pressed = ExtResource("45_ent7y")
+texture_hover = ExtResource("45_ent7y")
+script = ExtResource("46_lgh6g")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="board_IX/winpop_8/exitl2"]
+stream = ExtResource("13_ent7y")
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="board_IX/winpop_8/exitl2"]
+stream = ExtResource("12_hcots")
+
+[node name="retryl2" type="TextureButton" parent="board_IX/winpop_8"]
+layout_mode = 0
+offset_left = 115.0
+offset_top = 241.0
+offset_right = 183.0
+offset_bottom = 331.0
+texture_normal = ExtResource("47_os5ev")
+texture_pressed = ExtResource("48_i7spu")
+texture_hover = ExtResource("48_i7spu")
+script = ExtResource("49_677h3")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="board_IX/winpop_8/retryl2"]
+stream = ExtResource("13_ent7y")
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="board_IX/winpop_8/retryl2"]
+stream = ExtResource("12_hcots")
+
+[node name="nextlevell8" type="TextureButton" parent="board_IX/winpop_8"]
+layout_mode = 0
+offset_left = 186.0
+offset_top = 349.0
+offset_right = 308.0
+offset_bottom = 444.0
+texture_normal = ExtResource("50_cemn8")
+texture_pressed = ExtResource("51_8a6qy")
+texture_hover = ExtResource("51_8a6qy")
+script = ExtResource("52_r2rh4")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="board_IX/winpop_8/nextlevell8"]
+stream = ExtResource("13_ent7y")
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="board_IX/winpop_8/nextlevell8"]
+stream = ExtResource("12_hcots")
+
+[connection signal="button_down" from="backbot_l2" to="backbot_l2" method="_on_button_down"]
+[connection signal="mouse_entered" from="backbot_l2" to="backbot_l2" method="_on_mouse_entered"]
+[connection signal="pressed" from="backbot_l2" to="backbot_l2" method="_on_pressed"]
+[connection signal="button_down" from="restbutL8" to="restbutL8" method="_on_button_down"]
+[connection signal="mouse_entered" from="restbutL8" to="restbutL8" method="_on_mouse_entered"]
+[connection signal="pressed" from="restbutL8" to="restbutL8" method="_on_pressed"]
+[connection signal="button_down" from="board_IX/winpop_8/exitl2" to="board_IX/winpop_8/exitl2" method="_on_button_down"]
+[connection signal="mouse_entered" from="board_IX/winpop_8/exitl2" to="board_IX/winpop_8/exitl2" method="_on_mouse_entered"]
+[connection signal="pressed" from="board_IX/winpop_8/exitl2" to="board_IX/winpop_8/exitl2" method="_on_pressed"]
+[connection signal="button_down" from="board_IX/winpop_8/retryl2" to="board_IX/winpop_8/retryl2" method="_on_button_down"]
+[connection signal="mouse_entered" from="board_IX/winpop_8/retryl2" to="board_IX/winpop_8/retryl2" method="_on_mouse_entered"]
+[connection signal="pressed" from="board_IX/winpop_8/retryl2" to="board_IX/winpop_8/retryl2" method="_on_pressed"]
+[connection signal="button_down" from="board_IX/winpop_8/nextlevell8" to="board_IX/winpop_8/nextlevell8" method="_on_button_down"]
+[connection signal="mouse_entered" from="board_IX/winpop_8/nextlevell8" to="board_IX/winpop_8/nextlevell8" method="_on_mouse_entered"]
+[connection signal="pressed" from="board_IX/winpop_8/nextlevell8" to="board_IX/winpop_8/nextlevell8" method="_on_pressed"]

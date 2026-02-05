@@ -1,0 +1,88 @@
+[gd_scene load_steps=15 format=3 uid="uid://bjf2sr5esaxq5"]
+
+[ext_resource type="AudioStream" uid="uid://bb271bg488c7h" path="res://assets/audio/background_music.mp3" id="1_rm7xv"]
+[ext_resource type="Texture2D" uid="uid://cpo1unmlsolbk" path="res://assets/images/b ackground (1).png" id="2_rm7xv"]
+[ext_resource type="Texture2D" uid="uid://durefo4f332ux" path="res://assets/images/Gemini_Generated_Image_5oitep5oitep5oit (1).png" id="3_8sylb"]
+[ext_resource type="Texture2D" uid="uid://befv2lcu0niju" path="res://assets/images/Gemini_Generated_Image_qhtkokqht (3).png" id="4_ouxmk"]
+[ext_resource type="Texture2D" uid="uid://dq0o2m6h3gr60" path="res://assets/images/Gemini_Generated_Image_qhtkokqht (4).png" id="5_66sq1"]
+[ext_resource type="Texture2D" uid="uid://dhy0o06dr3488" path="res://assets/images/Gemini_Generated_Image_qhtkokqht (2).png" id="5_s5xs2"]
+[ext_resource type="Texture2D" uid="uid://cbtt5svb8g2pt" path="res://assets/images/Gemini_Generated_Image_lfal0rlfa (3).png" id="7_0c0dd"]
+[ext_resource type="Script" uid="uid://rw4ww13lwhb5" path="res://scenes/audio_stream_player_2d.gd" id="8_0c0dd"]
+[ext_resource type="AudioStream" uid="uid://67brbp540qiq" path="res://assets/audio/landing-on-grass-40650.mp3" id="8_8sylb"]
+[ext_resource type="Texture2D" uid="uid://cwc0m1xfm364e" path="res://assets/images/Gemini_Generated_Image_lfal0rlfa (2).png" id="8_66sq1"]
+[ext_resource type="Script" uid="uid://de314cwygpcdw" path="res://scenes/texture_button.gd" id="8_hcy3t"]
+[ext_resource type="AudioStream" uid="uid://blioxuq5mdtsm" path="res://assets/audio/walking-on-grass-363353_Nw84Cqi4.mp3" id="9_8sylb"]
+[ext_resource type="Script" uid="uid://t3iofi1e7j2b" path="res://scenes/texture_button_2.gd" id="10_ouxmk"]
+[ext_resource type="Texture2D" uid="uid://by042jupn2ndi" path="res://assets/images/Gemini_Generated_Image_lfal0rlfa (4).png" id="11_8sylb"]
+
+[node name="game" type="Node"]
+
+[node name="MainMenu" type="Node2D" parent="."]
+
+[node name="background_music" type="AudioStreamPlayer2D" parent="MainMenu"]
+stream = ExtResource("1_rm7xv")
+autoplay = true
+parameters/looping = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="MainMenu"]
+
+[node name="TextureRect" type="TextureRect" parent="MainMenu/CanvasLayer"]
+texture_filter = 1
+anchors_preset = -1
+anchor_left = 0.001
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 0.848
+offset_top = 2.0
+offset_right = 2.0
+offset_bottom = 80.0
+texture = ExtResource("2_rm7xv")
+
+[node name="Sprite2D" type="Sprite2D" parent="MainMenu/CanvasLayer/TextureRect"]
+position = Vector2(578, 219)
+scale = Vector2(0.957767, 1.02444)
+texture = ExtResource("3_8sylb")
+
+[node name="start" type="TextureButton" parent="MainMenu/CanvasLayer/TextureRect"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 442.0
+offset_top = 371.0
+offset_right = 722.0
+offset_bottom = 441.0
+texture_normal = ExtResource("4_ouxmk")
+texture_pressed = ExtResource("5_66sq1")
+texture_hover = ExtResource("5_s5xs2")
+script = ExtResource("8_hcy3t")
+
+[node name="clicksfx" type="AudioStreamPlayer2D" parent="MainMenu/CanvasLayer/TextureRect/start"]
+stream = ExtResource("8_8sylb")
+
+[node name="hover" type="AudioStreamPlayer2D" parent="MainMenu/CanvasLayer/TextureRect/start"]
+stream = ExtResource("9_8sylb")
+script = ExtResource("8_0c0dd")
+
+[node name="exit" type="TextureButton" parent="MainMenu/CanvasLayer/TextureRect"]
+layout_mode = 0
+offset_left = 433.0
+offset_top = 481.0
+offset_right = 713.0
+offset_bottom = 551.0
+texture_normal = ExtResource("7_0c0dd")
+texture_pressed = ExtResource("11_8sylb")
+texture_hover = ExtResource("8_66sq1")
+script = ExtResource("10_ouxmk")
+
+[node name="clicksfx" type="AudioStreamPlayer2D" parent="MainMenu/CanvasLayer/TextureRect/exit"]
+stream = ExtResource("8_8sylb")
+
+[node name="hover" type="AudioStreamPlayer2D" parent="MainMenu/CanvasLayer/TextureRect/exit"]
+stream = ExtResource("9_8sylb")
+script = ExtResource("8_0c0dd")
+
+[connection signal="button_down" from="MainMenu/CanvasLayer/TextureRect/start" to="MainMenu/CanvasLayer/TextureRect/start" method="_on_button_down"]
+[connection signal="mouse_entered" from="MainMenu/CanvasLayer/TextureRect/start" to="MainMenu/CanvasLayer/TextureRect/start" method="_on_mouse_entered"]
+[connection signal="pressed" from="MainMenu/CanvasLayer/TextureRect/start" to="MainMenu/CanvasLayer/TextureRect/start" method="_on_pressed"]
+[connection signal="button_down" from="MainMenu/CanvasLayer/TextureRect/exit" to="MainMenu/CanvasLayer/TextureRect/exit" method="_on_button_down"]
+[connection signal="mouse_entered" from="MainMenu/CanvasLayer/TextureRect/exit" to="MainMenu/CanvasLayer/TextureRect/exit" method="_on_mouse_entered"]
+[connection signal="pressed" from="MainMenu/CanvasLayer/TextureRect/exit" to="MainMenu/CanvasLayer/TextureRect/exit" method="_on_pressed"]

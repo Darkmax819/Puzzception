@@ -1,0 +1,69 @@
+[gd_scene load_steps=12 format=3 uid="uid://d2y1wc71ih2i8"]
+
+[ext_resource type="AudioStream" uid="uid://se0x8p3x8flm" path="res://assets/level_7/1-01 Dracula's Theme.mp3" id="1_13pg7"]
+[ext_resource type="Texture2D" uid="uid://cly2yce4ddpl7" path="res://assets/level_7/wallpaperflare.com_wallpaper.jpg" id="2_13pg7"]
+[ext_resource type="Texture2D" uid="uid://bu5wgmkjt67b1" path="res://assets/level_L4/Gemini_Generated_Image_o795afo79 (2).png" id="2_osjd6"]
+[ext_resource type="Texture2D" uid="uid://dlb24mejsiepj" path="res://assets/menu/Gemini_Generated_Image_u2li34u2li34u2li (1) (1).png" id="3_afo7w"]
+[ext_resource type="Texture2D" uid="uid://tpjv45tqoyuw" path="res://assets/level_L4/Gemini_Generated_Image_o795afo79 (3).png" id="3_udy1q"]
+[ext_resource type="Script" uid="uid://c83xe55etep8q" path="res://exit_l_4.gd" id="4_udy1q"]
+[ext_resource type="AudioStream" uid="uid://ycrb1osx3ucc" path="res://assets/audio/sword-clashhit-393837.mp3" id="6_afo7w"]
+[ext_resource type="Script" uid="uid://csmqqf00u2f4n" path="res://audio_stream_player_2d.gd" id="6_r7fqv"]
+[ext_resource type="AudioStream" uid="uid://b406fobxuyvec" path="res://assets/audio/violent-sword-slice-2-393841.mp3" id="8_dghn3"]
+[ext_resource type="Script" uid="uid://c1kexpjpd7wf6" path="res://board_l_7.gd" id="10_dghn3"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_r7fqv"]
+
+[node name="LeveL_4" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="background_L4sfx" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("1_13pg7")
+autoplay = true
+parameters/looping = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(578, 323)
+scale = Vector2(0.608333, 0.609259)
+texture = ExtResource("2_13pg7")
+
+[node name="Sprite2D" type="Sprite2D" parent="Sprite2D"]
+position = Vector2(-5.34058e-05, -50.8815)
+scale = Vector2(1.30486, 1.0692)
+texture = ExtResource("3_afo7w")
+
+[node name="exit_L4" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 502.0
+offset_top = 484.0
+offset_right = 667.0
+offset_bottom = 564.0
+texture_normal = ExtResource("3_udy1q")
+texture_pressed = ExtResource("3_udy1q")
+texture_hover = ExtResource("2_osjd6")
+script = ExtResource("4_udy1q")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="exit_L4"]
+stream = ExtResource("6_afo7w")
+script = ExtResource("6_r7fqv")
+
+[node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="exit_L4"]
+stream = ExtResource("8_dghn3")
+script = ExtResource("6_r7fqv")
+
+[node name="board_l7" type="Node2D" parent="."]
+script = ExtResource("10_dghn3")
+
+[node name="boardaim" type="AnimatedSprite2D" parent="board_l7"]
+sprite_frames = SubResource("SpriteFrames_r7fqv")
+
+[node name="boardimg5" type="Sprite2D" parent="board_l7"]
+
+[connection signal="button_down" from="exit_L4" to="exit_L4" method="_on_button_down"]
+[connection signal="mouse_entered" from="exit_L4" to="exit_L4" method="_on_mouse_entered"]
+[connection signal="pressed" from="exit_L4" to="exit_L4" method="_on_pressed"]
+[connection signal="finished" from="exit_L4/AudioStreamPlayer2D2" to="exit_L4" method="_on_audio_stream_player_2d_finished"]

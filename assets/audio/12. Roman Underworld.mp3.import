@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dm2kuy4r8l6v6"
+path="res://.godot/imported/12. Roman Underworld.mp3-11b0670f9ee76632c258236462f9f073.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/12. Roman Underworld.mp3"
+dest_files=["res://.godot/imported/12. Roman Underworld.mp3-11b0670f9ee76632c258236462f9f073.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
